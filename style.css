@@ -4,19 +4,19 @@ body {
   display: flex;
   justify-content: center;
   align-items: center;
-  height: 10vh;
-margin: 2;
+  height: 100vh;
+  margin: 0;
   font-family: 'Arial', sans-serif;
 }
 
 
 .stopwatch {
   background: #ff5;
-  padding: 1.5re 3rem;
+  padding: 1.5rem 3rem;
   border-radius: 10px;
-  box-shadow: 0 02px 30px rgba(0, 0, 0, 0.1);
+  box-shadow: 0 2px 30px rgba(0, 0, 0, 0.1);
   text-align: center;
-  width: 30px;
+  width: 320px;
 }
 
 
